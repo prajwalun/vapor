@@ -1,4 +1,4 @@
-# Vapor - Digital Apprenticeship Factory
+# Vapor - Model Distillation
 
 A system that "compiles" expensive reasoning (gpt-4o) into cheap, specialized execution (fine-tuned gpt-4o-mini) via automated web-action distillation.
 

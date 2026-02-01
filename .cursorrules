@@ -1,0 +1,19 @@
+# Vapor: Digital Apprenticeship Factory Rules
+
+## Tech Stack Context
+- Framework: FastAPI (Backend), Next.js (Frontend/Dashboard)
+- Web Automation: Browserbase SDK + Stagehand (v3)
+- Observability: Weights & Biases Weave (Tracing & Golden Pairs)
+- LLMs: gpt-4o (Optimizer/Teacher), gpt-4o-mini (Operator/Student/Fine-tune target)
+- Cache: Redis Cloud (Session state, cross-session lessons)
+
+## Coding Standards
+- Use async/await for all Browserbase and Stagehand calls.
+- Implement "Self-Healing" logic: Wrap Operator calls in try/catch; on failure, trigger Optimizer (gpt-4o) to analyze DOM and provide a 'fix'.
+- Weave Integration: Every agent action must be wrapped in `weave.op()`.
+- Error Handling: Use Stagehand's error types to trigger the "Evolution Cycle."
+
+## Structural Preferences
+- Keep "Specialists" (Fine-tuned model IDs) in SQLite registry.
+- Use a 'Controller' pattern to manage the handoff between Operator and Optimizer.
+- Agent naming: Operator (gpt-4o-mini), Optimizer (gpt-4o)

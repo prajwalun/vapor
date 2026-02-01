@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+browserbase
+stagehand
+weave
+pydantic
+python-dotenv
+openai
+httpx
+redis
